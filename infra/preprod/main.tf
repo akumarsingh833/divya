@@ -3,3 +3,5 @@ module "rg" {
     rg_name = var.rg_name
     rg_location = var.rg_location
   }
+
+  hello dear how are u
